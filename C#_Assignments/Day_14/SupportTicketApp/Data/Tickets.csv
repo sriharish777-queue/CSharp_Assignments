@@ -1,0 +1,9 @@
+TicketNumber,UserId,Summary,Priority,CreatedAt
+101,u001,Email not working,3,2026-11-30 09:15:00
+102,u002,"VPN drops, needs reset",5,2026-11-30 10:00:00
+103,u001,Email not working,3,2026-11-30 11:20:00
+104,u003,"Printer says ""Out of toner""",2,2026-11-30 08:45:00
+105,u004,Laptop won't boot,5,2026-11-30 07:30:00
+106,u002,"VPN drops, needs reset",4,2026-11-30 12:00:00
+107,u005,Password reset,1,2026-11-30 13:10:00
+108,u003,Printer floor 2 jam,3,2026-11-30 14:00:00

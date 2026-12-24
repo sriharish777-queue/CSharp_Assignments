@@ -1,0 +1,10 @@
+<Solution>
+  </Folder>
+  <Project Path="CRMApp/CRMApp.csproj" />
+  <Project Path="InsuranceManagement/InsuranceManagement.csproj" />
+  <Project Path="LoanEligibilityApp/LoanEligibilityApp.csproj" />
+  <Project Path="SupportTicketApp/SupportTicketApp.csproj" />
+  <Project Path="Tasks/CalculatorApp/CalculatorApp.csproj" />
+  <Project Path="Tasks/Extensions/Extensions.csproj" />
+  <Project Path="Tasks/Product/Product.csproj" />
+</Solution>
